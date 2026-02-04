@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./login.css" />
+  <title>Login</title>
+</head>
+<body>
+
+  <div class="container">
+    <form class="login-form" id="loginForm">
+      <h2>Login</h2>
+
+      <label>Email or Mobile</label>
+      <input type="text" id="identifier" placeholder="Enter email or mobile">
+
+      <label>Password</label>
+      <div class="password-box">
+        <input type="password" id="password" placeholder="Enter password">
+        <span id="togglePassword">👁</span>
+      </div>
+
+      <button type="submit">Login</button>
+
+      <p class="signup-text">
+        Don’t have an account?
+        <a href="../Registration/Registration.html">Register</a>
+      </p>
+
+      <p id="error"></p>
+    </form>
+  </div>
+
+  <script src="./login.js"></script>
+</body>
+</html>
